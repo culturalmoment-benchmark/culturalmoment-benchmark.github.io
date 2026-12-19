@@ -8,7 +8,7 @@
 > the same concept.
 
 Project page: https://culturalmoment-benchmark.github.io/
-Paper: https://arxiv.org/abs/2608.23065 (arXiv:2608.23065)
+Paper: https://aclanthology.org/2026.emnlp-main.1913/ (ACL Anthology); preprint https://arxiv.org/abs/2608.23065
 Data: https://huggingface.co/datasets/Multimedia-SMU/culturalmoment-benchmark
 Licence: data CC BY-NC-SA 4.0; website CC BY-SA 4.0
 Contact: buraks@smu.edu.sg
@@ -66,14 +66,26 @@ https://culturalmoment-benchmark.github.io/
 
 ## Citation
 
-@misc{satar2026cultural,
-  title={Cultural Moment Benchmark: Evaluating Video Cultural Reasoning and Grounding in Southeast Asia},
-  author={Burak Satar and Zhixin Ma and Yu-Tong Cheng and Huy Hoang Tran and Phuong Anh Nguyen and Chong-Wah Ngo},
-  year={2026},
-  eprint={2608.23065},
-  archivePrefix={arXiv},
-  url={https://arxiv.org/abs/2608.23065}
+@inproceedings{satar-etal-2026-cultural,
+    title = "Cultural Moment Benchmark: Evaluating Video Cultural Reasoning and Grounding in {S}outheast {A}sia",
+    author = "Satar, Burak  and
+      Ma, Zhixin  and
+      Yu-Tong, Cheng  and
+      Tran, Huy Hoang  and
+      Nguyen, Phuong Anh  and
+      Ngo, Chong-Wah",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Junyi Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.1913/",
+    doi = "10.18653/2026.emnlp-main.1913",
+    pages = "43574--43607"
 }
 
-Accepted to the EMNLP 2026 Main Conference as an Oral. This entry will be replaced by the
-ACL Anthology version once published.
+Published at the EMNLP 2026 Main Conference (Oral).
